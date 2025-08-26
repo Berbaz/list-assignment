@@ -21,4 +21,11 @@ Run the script using Python:
 ```bash
 python main.py
 
+## Output
+
+[10, 15, 20, 30, 40, 50, 60]
+Index of 30: 3
+
+
+
 
